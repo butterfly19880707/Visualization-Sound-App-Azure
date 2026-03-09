@@ -1,0 +1,5 @@
+{
+  "name": "Azure Ripple Visualizer",
+  "description": "A serene music visualizer evoking raindrops in a clear blue pond with gold accents.",
+  "requestFramePermissions": ["microphone"]
+}
